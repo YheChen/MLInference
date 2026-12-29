@@ -264,3 +264,7 @@ load_test/
 training/
   train.py             – Generates synthetic data + trains sklearn model
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
